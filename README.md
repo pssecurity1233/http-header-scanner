@@ -43,3 +43,11 @@ Header presence alone does not establish that an application is secure. Values, 
 ## Author
 
 [Prathamesh Shelar](https://github.com/pssecurity1233) | Cybersecurity and application security research
+
+## Contribute
+
+**First task** · Improve documentation about deprecated browser headers or add examples using fictional response data.
+
+[Check existing issues](https://github.com/pssecurity1233/http-header-scanner/issues) before opening a report. Include the environment, steps to reproduce, expected result and observed result. Omit credentials, personal records and confidential findings.
+
+For a pull request, use a focused branch, describe the change and include the checks you ran. Keep unrelated formatting changes separate.
